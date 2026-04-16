@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Laravel
 backend/vendor/
 backend/.env
@@ -14,3 +15,32 @@ frontend/dist/
 # OS
 .DS_Store
 Thumbs.db
+=======
+# --- Docker ---
+.docker/
+docker-compose.override.yml
+
+# --- Backend (Laravel) ---
+/Backend/vendor/
+/Backend/.env
+/Backend/.env.backup
+/Backend/storage/*.key
+/Backend/public/storage
+/Backend/public/hot
+/Backend/public/storage
+
+# --- Frontend (Angular) ---
+/Frontend/node_modules/
+/Frontend/dist/
+/Frontend/.angular/
+/Frontend/.env
+/Frontend/npm-debug.log*
+/Frontend/.vscode/
+
+# --- Système & Divers ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
+>>>>>>> 01580f285e1dd63287558d4c16be6df152c4e109

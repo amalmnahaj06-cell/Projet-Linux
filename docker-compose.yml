@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 version: '3.8'
 
 services:
@@ -32,3 +33,18 @@ services:
       MYSQL_ROOT_PASSWORD: root
     depends_on:
       - db
+=======
+services:
+  backend:
+    build: ./Backend
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./Backend:/var/www
+
+  frontend:
+    build: ./Frontend
+    ports:
+      - "4200:80"
+    
+>>>>>>> 01580f285e1dd63287558d4c16be6df152c4e109
