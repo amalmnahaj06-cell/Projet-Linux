@@ -1,0 +1,13 @@
+services:
+  backend:
+    build: ./Backend
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./Backend:/var/www
+
+  frontend:
+    build: ./Frontend
+    ports:
+      - "4200:80"
+    
